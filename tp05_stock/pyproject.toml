@@ -1,7 +1,7 @@
 [project]
 name = "tp05-stock"
 version = "0.1.0"
-description = "Add your description here"
+description = "TP Python - utilisation des listes et des tuples"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []

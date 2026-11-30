@@ -1,7 +1,7 @@
 [project]
 name = "tp01-prise-en-main"
 version = "0.1.0"
-description = "Add your description here"
+description = "Prise en main python , 1e tp"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []

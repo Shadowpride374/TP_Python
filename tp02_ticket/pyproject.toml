@@ -1,7 +1,7 @@
 [project]
 name = "tp02-ticket"
 version = "0.1.0"
-description = "Add your description here"
+description = "TP python, utilisation des variables, types, chaînes"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
